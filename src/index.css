@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+
+
+.input-box input,
+.input-box select {
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  border: 1px solid #e0e0e0;
+}
+
+.swap-btn {
+  padding: 0.6rem 1.2rem;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  margin: 1rem auto;
+  display: block;
+}
+.convert-btn {
+  padding: 1rem;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  width: 100%;
+  margin-top: 1rem;
+}
